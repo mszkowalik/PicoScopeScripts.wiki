@@ -1,2 +1,2 @@
 after You set FStart, FEnd and Fstep which controll measurement span ( max AWG frequency is 1MHz) you need to set Generator pk-pk voltage. Maximum is 4V0 pk-pk.
-You can set the filename, so the measurements will be saved
+If you set variable SaveFile to true, measurements will be saved to file under name of current date and time.
